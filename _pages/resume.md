@@ -5,7 +5,7 @@ permalink: "/resume/"
 ---
 
 # Ruiyan Wang
-rywang42 at outlook dot com OR rywang42 at stanford dot edu • [https://rywang42.github.io/](https://rywang42.github.io/)
+rywang42 at stanford dot edu • [https://rywang42.github.io/](https://rywang42.github.io/) • Stanford, CA 94305, USA
 
 <!-- --- -->
 
@@ -14,6 +14,7 @@ rywang42 at outlook dot com OR rywang42 at stanford dot edu • [https://rywang4
 
 ### [Stanford University](https://www.stanford.edu/) *Stanford, CA, USA*
 **PhD in Theoretical Chemistry** (Sept 2023 -- Present)
+Advisor: [Professor Todd J. Martínez](https://mtzweb.stanford.edu/)
 - GPA: 4.075
 - Coursework: computational chemistry basics (CHEM261), machine learning (CHEM263), statistical inference (STATS200), parallel computing (CME/EE213), linear dynamical systems (CME/EE263), convex optimization (CME/EE364a)
 
@@ -29,31 +30,42 @@ rywang42 at outlook dot com OR rywang42 at stanford dot edu • [https://rywang4
 <br>
 ## Research Experience
 
-### [Stanford University](https://www.stanford.edu/) *Stanford, CA, USA*
+### [Stanford University, Martínez Group](https://mtzweb.stanford.edu/) *Stanford, CA, USA*
 **Graduate Research Assistant** (February 2024 -- Present)
-Advisor: [Professor Todd J. Martínez](https://mtzweb.stanford.edu/)
-- **GPU-native DF-CASSCF (TeraChem)** — designed and implemented density-fitting ERI construction and GPU kernels (McMurchie–Davidson integrals, 2/3-center routines). Focuses include integral recasting as BLAS-friendly tensor contractions, memory-hierarchy optimizations, and Nsight-driven bottleneck elimination.
-- **Mixed-precision strategies & kernel engineering** — performed experiments with TF32/FP16 emulation and precision-binning of integrals to trade accuracy and throughput on AI-optimized tensor units.
-- **Sparsity-aware THC research** — prototyped Tensor Hyper-Contraction for multireference methods.
-- **Nanoreactor / AI + simulation integration** — benchmarked DFT vs ML interatomic potentials and developed automated reaction-cycle detection and manifold-learning analyses.
-- **Software engineering & tooling** — refactored and modularized TeraChem components (C/C++), maintained and upgraded the Nanoreactor codebase (Python), added testing/CI-friendly interfaces, and profiled/optimized kernels for multi-GPU workflows.
+- **GPU-native CASSCF (TeraChem)** — develop GPU-native density-fitting and tensor-hypercontraction algorithms for complete active space self-consistent field methods; designed and implemented density-fitting ERI construction and GPU kernels (McMurchie–Davidson integrals, 2/3-center routines).
+- **Kernel engineering & performance** — recast electron-repulsion-integral operations as BLAS-friendly tensor contractions; optimize GPU kernels, memory movement, and numerical bottlenecks using NVIDIA Nsight; experimented with TF32/FP16 emulation and precision-binning of integrals on AI-optimized tensor units.
+- **Nanoreactor / AI + simulation integration** — build automated Nanoreactor analysis workflows and benchmark density-functional methods against machine-learned potentials.
+- **Software engineering & tooling** — refactored and modularized TeraChem components (C/C++), maintained and upgraded the Nanoreactor codebase (Python), and added testing/CI-friendly interfaces.
 
 **Graduate Teaching Assistant** (September 2023 -- June 2024)
 General chemistry (CHEM31M, Fall 2023) and organic chemistry (CHEM33, Winter & Spring 2024)
 
 ### [Knowles Lab & Klenerman Lab, Yusuf Hamied Department of Chemistry](https://www-knowles.ch.cam.ac.uk/) *Cambridge, UK*
 **Summer Research Student** (July 2023 -- August 2023)
-- Exploratory investigation of pathological protein aggregation patterns on brain images using image processing, modeling, and visualization tools (e.g., `scikit-image`, `lmfit`, `streamlit`)
-- Contributed to the publication: *Tau accumulation patterns in PSP constrain mechanisms and quantify cell-to-cell and cell-autonomous aggregation rates*. [medRxiv (2024)](https://www.medrxiv.org/content/10.1101/2024.12.14.24318991v1)
+- Developed image-processing, modeling, and visualization workflows for spatial patterns of tau aggregation (e.g., `scikit-image`, `lmfit`, `streamlit`)
+- Contributed to the publication: *A Mathematical Model of Cellular Aggregation Predicts Patterns of Tau Accumulation in Neurodegenerative Disease*. [Advanced Science (2026)](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202511297)
 
 ### [Blouet Lab, Wellcome-MRC Institute of Metabolic Science](https://www.blouetlab.org/) *Cambridge, UK*
 **Summer Research Student, Amgen Scholar** (June 2022 -- Sept 2022)
-- Conducted immunohistochemistry assays, cryosectioning using microtome, confocal microscopy, and image analysis with ImageJ
+- Performed immunohistochemistry, cryosectioning, confocal microscopy, and image analysis (ImageJ) of neuronal nutrient sensing
 - Funded by the Amgen Foundation through the Amgen Scholars Program
-- Contributed to the publication: *Cav3.1 is a leucine sensor in POMC neurons mediating appetite suppression and weight loss*. [bioRxiv (2024)](https://www.biorxiv.org/content/10.1101/2024.09.13.612843v1)
+- Contributed to a publication in [Cell Metabolism (2026)](https://www.cell.com/cell-metabolism/fulltext/S1550-4131%2826%2900111-7)
+
+### [Centre for Climate Repair at Cambridge](https://www.climaterepair.cam.ac.uk/) *Cambridge, UK*
+**Summer Research Student** (June 2021 -- Sept 2021)
+- Evaluated greenhouse-gas-removal approaches and developed Excel/VBA tools for quantitative comparison
+- Funded by a Cambridge Engineering UROP
 
 <br>
-## Poster Presentations
+## Selected Publications
+
+- **2026:** **Wang, R.**, Wang, Y., Lu, L., Hait, D., & Martínez, T. J. "Complete Active Space Self-Consistent Field with GPU-Accelerated Density Fitting." [*J. Chem. Theory Comput.* 22, 3398–3414](https://pubs.acs.org/doi/10.1021/acs.jctc.5c02079).
+- **In preparation:** Two first-author manuscripts on tensor hypercontraction and Cholesky grid pruning for large-scale CASSCF.
+
+<br>
+## Presentations
+
+### [International Congress of Quantum Chemistry (ICQC)](https://www.icqc2026.org/) (2026)
 
 ### [American Conference on Theoretical Chemistry (ACTC)](https://www.actc2024.org/home) *Chapel Hill, NC* (June 2024)
 
@@ -63,21 +75,32 @@ General chemistry (CHEM31M, Fall 2023) and organic chemistry (CHEM33, Winter & S
 ### [Amgen Scholar Annual Symposium (European)](https://amgenscholars.bio.cam.ac.uk/amgen-european-symposium/2022-symposium/) *Cambridge, UK* (Sept 2022)
 **Characterisation of the role Cav3.1 T-type calcium channel in leucine sensing in the mediobasal hypothalamus with immunofluorescence**
 
+<br>
+## Honors & Additional Distinctions
+
+**Research funding:**
+Trinity College Summer Studentship (2023); Amgen Scholar (2022); Cambridge Engineering UROP (2021)
+
+**Academic honors:**
+Trinity College Senior Scholarship (2022), Junior Scholarship (2021), and Yusuf Hamied Department of Chemistry examination prizes (2021–2023)
+
+**Scientific illustration:**
+Original watercolor illustrations selected for [four published scientific journal covers](/journal-covers/)
 
 <br>
 ## Skills
 
-**Intermediate Knowledge:**
-Python, C++ (CUDA), Julia, LaTeX, MS Office Suite, Adobe Photoshop, Blender
+**Programming:**
+Python, C/C++, CUDA, Julia; MATLAB, MySQL, HTML, CSS
 
-**Basic Knowledge:**
-MATLAB, MySQL, HTML, CSS, ImageJ, Adobe InDesign, Adobe Illustrator
+**Scientific computing:**
+GPU programming, numerical linear algebra, profiling, software testing, CI; TeraChem, Q-Chem, PySCF, Psi4, Gaussian
 
-**Computational chemistry packages:**
-Gaussian, TeraChem, Q-Chem, pyscf, psi4, VMD, Avogadro
+**Imaging and design:**
+ImageJ, Krita, Adobe Photoshop, Illustrator, InDesign, Blender, Figma
 
 **Natural languages:**
-English (*Fluent*), Chinese Mandarin (*Native*), French (*Basic*)
+Chinese Mandarin (*Native*), English (*Fluent*), French (*Basic*)
 
 **Interests and Hobbies:**
 Painting, 3D Modelling, Calligraphy, Photography, Reading
