@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Haleakala/IMG_2890.JPG",
+  "source_sha256": "111cacc44a7209b9be673b79d96ab1e46483ef7c8efd83064906e0d5710f6a32",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "010c7991cd5e5e44",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:56+00:00"
+}

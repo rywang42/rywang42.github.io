@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/LA/IMG_2653.JPG",
+  "source_sha256": "8e459b2e0fe25779109ddb31f15d434c5b292494f7dc09091c92455954dc8baf",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "c9b2f0b772343ff9",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:43+00:00"
+}

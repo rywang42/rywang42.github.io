@@ -13,9 +13,85 @@
       "corrections": [
         {
           "type": "plane",
-          "polygon": [[0.022, 0.440], [0.553, 0.326], [0.624, 0.822], [0.300, 0.932], [0.200, 0.965], [0.155, 0.975], [0.083, 0.998], [0.072, 0.885], [0.053, 0.720]],
+          "polygon": [
+            [
+              0.022,
+              0.44
+            ],
+            [
+              0.553,
+              0.326
+            ],
+            [
+              0.624,
+              0.822
+            ],
+            [
+              0.3,
+              0.932
+            ],
+            [
+              0.2,
+              0.965
+            ],
+            [
+              0.155,
+              0.975
+            ],
+            [
+              0.083,
+              0.998
+            ],
+            [
+              0.072,
+              0.885
+            ],
+            [
+              0.053,
+              0.72
+            ]
+          ],
           "band": 0.03,
-          "keep": [[[0.0, 0.80], [0.062, 0.80], [0.075, 0.90], [0.110, 0.905], [0.150, 0.910], [0.168, 0.930], [0.172, 0.975], [0.200, 1.0], [0.0, 1.0]]]
+          "keep": [
+            [
+              [
+                0.0,
+                0.8
+              ],
+              [
+                0.062,
+                0.8
+              ],
+              [
+                0.075,
+                0.9
+              ],
+              [
+                0.11,
+                0.905
+              ],
+              [
+                0.15,
+                0.91
+              ],
+              [
+                0.168,
+                0.93
+              ],
+              [
+                0.172,
+                0.975
+              ],
+              [
+                0.2,
+                1.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          ]
         }
       ]
     },
@@ -35,10 +111,33 @@
         {
           "type": "layers",
           "background": 0.3,
-          "recede": { "y": [0.27, 0.915], "value": 0.1 },
+          "recede": {
+            "y": [
+              0.27,
+              0.915
+            ],
+            "value": 0.1
+          },
           "layers": [
             {
-              "polygon": [[0.12, 0.315], [0.93, 0.315], [0.93, 0.705], [0.12, 0.705]],
+              "polygon": [
+                [
+                  0.12,
+                  0.315
+                ],
+                [
+                  0.93,
+                  0.315
+                ],
+                [
+                  0.93,
+                  0.705
+                ],
+                [
+                  0.12,
+                  0.705
+                ]
+              ],
               "min_luminance": 0.26,
               "open": 0.0015,
               "close": 0.01,
@@ -47,9 +146,1399 @@
               "value": 0.8
             }
           ],
-          "protect": [[0.0, 0.0, 1.0, 0.27], [0.0, 0.915, 1.0, 1.0]]
+          "protect": [
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.27
+            ],
+            [
+              0.0,
+              0.915,
+              1.0,
+              1.0
+            ]
+          ]
         }
       ]
+    },
+    {
+      "src": "images/galleries/watercolour/-1.JPG",
+      "out": "images/depth/watercolour/-1.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/0.JPG",
+      "out": "images/depth/watercolour/0.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/1.JPG",
+      "out": "images/depth/watercolour/1.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/2.JPG",
+      "out": "images/depth/watercolour/2.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/3.JPG",
+      "out": "images/depth/watercolour/3.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/4.JPG",
+      "out": "images/depth/watercolour/4.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/5.JPG",
+      "out": "images/depth/watercolour/5.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/6.JPG",
+      "out": "images/depth/watercolour/6.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/7.JPG",
+      "out": "images/depth/watercolour/7.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/8.JPG",
+      "out": "images/depth/watercolour/8.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/9.JPG",
+      "out": "images/depth/watercolour/9.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/10.JPG",
+      "out": "images/depth/watercolour/10.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/11.JPG",
+      "out": "images/depth/watercolour/11.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/12.JPG",
+      "out": "images/depth/watercolour/12.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/13.JPG",
+      "out": "images/depth/watercolour/13.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/14.JPG",
+      "out": "images/depth/watercolour/14.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/15.JPG",
+      "out": "images/depth/watercolour/15.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/16.JPG",
+      "out": "images/depth/watercolour/16.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/17.JPG",
+      "out": "images/depth/watercolour/17.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/18.JPG",
+      "out": "images/depth/watercolour/18.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/20.JPG",
+      "out": "images/depth/watercolour/20.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/21.JPG",
+      "out": "images/depth/watercolour/21.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "seed": [
+            0.3,
+            0.3
+          ]
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/22.JPG",
+      "out": "images/depth/watercolour/22.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "seed": [
+            0.45,
+            0.35
+          ]
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/23.JPG",
+      "out": "images/depth/watercolour/23.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/24.JPG",
+      "out": "images/depth/watercolour/24.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/25.JPG",
+      "out": "images/depth/watercolour/25.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/26.JPG",
+      "out": "images/depth/watercolour/26.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "seed": [
+            0.3,
+            0.6
+          ]
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/27.JPG",
+      "out": "images/depth/watercolour/27.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/28.JPG",
+      "out": "images/depth/watercolour/28.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/29.JPG",
+      "out": "images/depth/watercolour/29.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "seed": [
+            0.42,
+            0.4
+          ]
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/30.JPG",
+      "out": "images/depth/watercolour/30.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/31.JPG",
+      "out": "images/depth/watercolour/31.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/32.JPG",
+      "out": "images/depth/watercolour/32.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/33.JPG",
+      "out": "images/depth/watercolour/33.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "fit": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "notes": "Paintings fill the frame: the whole picture is one robust plane (the estimator read depth into the painted scenes)."
+    },
+    {
+      "src": "images/galleries/watercolour/34.JPG",
+      "out": "images/depth/watercolour/34.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/35.JPG",
+      "out": "images/depth/watercolour/35.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/36.JPG",
+      "out": "images/depth/watercolour/36.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/37.JPG",
+      "out": "images/depth/watercolour/37.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/38.JPG",
+      "out": "images/depth/watercolour/38.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/39.JPG",
+      "out": "images/depth/watercolour/39.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/40.JPG",
+      "out": "images/depth/watercolour/40.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/41.JPG",
+      "out": "images/depth/watercolour/41.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/42.JPG",
+      "out": "images/depth/watercolour/42.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/43.JPG",
+      "out": "images/depth/watercolour/43.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "seed": [
+            0.45,
+            0.5
+          ]
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/44.JPG",
+      "out": "images/depth/watercolour/44.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/45.JPG",
+      "out": "images/depth/watercolour/45.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/46.JPG",
+      "out": "images/depth/watercolour/46.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/47.JPG",
+      "out": "images/depth/watercolour/47.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/48.JPG",
+      "out": "images/depth/watercolour/48.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/49.JPG",
+      "out": "images/depth/watercolour/49.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/50.JPG",
+      "out": "images/depth/watercolour/50.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/51.JPG",
+      "out": "images/depth/watercolour/51.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/52.JPG",
+      "out": "images/depth/watercolour/52.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/53.JPG",
+      "out": "images/depth/watercolour/53.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/54.JPG",
+      "out": "images/depth/watercolour/54.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/55.JPG",
+      "out": "images/depth/watercolour/55.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/56.JPG",
+      "out": "images/depth/watercolour/56.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "keep_margin": null,
+          "tolerance": null
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/57.JPG",
+      "out": "images/depth/watercolour/57.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/58.JPG",
+      "out": "images/depth/watercolour/58.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/59.JPG",
+      "out": "images/depth/watercolour/59.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/60.JPG",
+      "out": "images/depth/watercolour/60.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/61.jpg",
+      "out": "images/depth/watercolour/61.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/62.jpg",
+      "out": "images/depth/watercolour/62.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/mom-birthday.png",
+      "out": "images/depth/watercolour/mom-birthday.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/white-memorial-fountain.jpg",
+      "out": "images/depth/watercolour/white-memorial-fountain.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/memorial-church.jpg",
+      "out": "images/depth/watercolour/memorial-church.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet",
+          "tolerance": null,
+          "keep_margin": null,
+          "polygon": [
+            [
+              0.1,
+              0.115
+            ],
+            [
+              0.905,
+              0.105
+            ],
+            [
+              0.905,
+              0.925
+            ],
+            [
+              0.1,
+              0.925
+            ]
+          ]
+        }
+      ],
+      "notes": "Sheet leaning on a wall at almost the same depth: sheet outline given explicitly, flattened to a plane."
+    },
+    {
+      "src": "images/galleries/watercolour/the-oval.jpg",
+      "out": "images/depth/watercolour/the-oval.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/stanford-bookmarks.jpg",
+      "out": "images/depth/watercolour/stanford-bookmarks.depth.png",
+      "status": "approved",
+      "notes": "Desk/still-life scene: automatic estimate reviewed, physically plausible."
+    },
+    {
+      "src": "images/galleries/watercolour/yosemite-valley.jpg",
+      "out": "images/depth/watercolour/yosemite-valley.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/santa-clara-beach.jpg",
+      "out": "images/depth/watercolour/santa-clara-beach.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/watercolour/walton-lighthouse.jpg",
+      "out": "images/depth/watercolour/walton-lighthouse.depth.png",
+      "status": "corrected",
+      "corrections": [
+        {
+          "type": "sheet"
+        }
+      ],
+      "notes": "Photo of a physical painting: the sheet is found automatically and flattened to a plane, so the painted scene never bulges or dips."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2041.JPG",
+      "out": "images/depth/photography/LA/IMG_2041.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2050.JPG",
+      "out": "images/depth/photography/LA/IMG_2050.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2051.JPG",
+      "out": "images/depth/photography/LA/IMG_2051.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2088.JPG",
+      "out": "images/depth/photography/LA/IMG_2088.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2112.JPG",
+      "out": "images/depth/photography/LA/IMG_2112.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2216.JPG",
+      "out": "images/depth/photography/LA/IMG_2216.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2225.JPG",
+      "out": "images/depth/photography/LA/IMG_2225.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2233.JPG",
+      "out": "images/depth/photography/LA/IMG_2233.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2235.JPG",
+      "out": "images/depth/photography/LA/IMG_2235.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2581.JPG",
+      "out": "images/depth/photography/LA/IMG_2581.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2582.JPG",
+      "out": "images/depth/photography/LA/IMG_2582.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2596.JPG",
+      "out": "images/depth/photography/LA/IMG_2596.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2613.JPG",
+      "out": "images/depth/photography/LA/IMG_2613.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2618.JPG",
+      "out": "images/depth/photography/LA/IMG_2618.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2625.JPG",
+      "out": "images/depth/photography/LA/IMG_2625.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2630.JPG",
+      "out": "images/depth/photography/LA/IMG_2630.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2632.JPG",
+      "out": "images/depth/photography/LA/IMG_2632.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2636.JPG",
+      "out": "images/depth/photography/LA/IMG_2636.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2650.JPG",
+      "out": "images/depth/photography/LA/IMG_2650.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2652.JPG",
+      "out": "images/depth/photography/LA/IMG_2652.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2653.JPG",
+      "out": "images/depth/photography/LA/IMG_2653.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2654.JPG",
+      "out": "images/depth/photography/LA/IMG_2654.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2655.JPG",
+      "out": "images/depth/photography/LA/IMG_2655.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2659.JPG",
+      "out": "images/depth/photography/LA/IMG_2659.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2662.JPG",
+      "out": "images/depth/photography/LA/IMG_2662.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2665.JPG",
+      "out": "images/depth/photography/LA/IMG_2665.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2670.JPG",
+      "out": "images/depth/photography/LA/IMG_2670.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2690.JPG",
+      "out": "images/depth/photography/LA/IMG_2690.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2695.JPG",
+      "out": "images/depth/photography/LA/IMG_2695.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/LA/IMG_2737.JPG",
+      "out": "images/depth/photography/LA/IMG_2737.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2817.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2817.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2832.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2832.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2849.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2849.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2859.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2859.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2861.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2861.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2862.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2862.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2879.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2879.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Haleakala/IMG_2890.JPG",
+      "out": "images/depth/photography/Haleakala/IMG_2890.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Kona/IMG_2986.JPG",
+      "out": "images/depth/photography/Kona/IMG_2986.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Kona/IMG_3000.JPG",
+      "out": "images/depth/photography/Kona/IMG_3000.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Kona/IMG_3004.JPG",
+      "out": "images/depth/photography/Kona/IMG_3004.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3074.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3074.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3084.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3084.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3098.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3098.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3126.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3126.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3170.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3170.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Mauna Kea/IMG_3186.JPG",
+      "out": "images/depth/photography/Mauna Kea/IMG_3186.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Oahu/IMG_3295.JPG",
+      "out": "images/depth/photography/Oahu/IMG_3295.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Oahu/IMG_3312.JPG",
+      "out": "images/depth/photography/Oahu/IMG_3312.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Oahu/IMG_3314.JPG",
+      "out": "images/depth/photography/Oahu/IMG_3314.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Oahu/IMG_3341.JPG",
+      "out": "images/depth/photography/Oahu/IMG_3341.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Oahu/IMG_3342.JPG",
+      "out": "images/depth/photography/Oahu/IMG_3342.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Yosemite/IMG_3431.jpg",
+      "out": "images/depth/photography/Yosemite/IMG_3431.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Yosemite/IMG_3576.jpg",
+      "out": "images/depth/photography/Yosemite/IMG_3576.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/photography/Yosemite/IMG_3589.jpg",
+      "out": "images/depth/photography/Yosemite/IMG_3589.depth.png",
+      "status": "approved",
+      "notes": "Automatic estimate reviewed: plausible ordering, no visible errors."
+    },
+    {
+      "src": "images/galleries/covers/jctcce.2026.22.issue-7.xlargecover-2.jpg",
+      "out": "images/depth/covers/jctcce.2026.22.issue-7.xlargecover-2.depth.png",
+      "status": "corrected",
+      "size": 1024,
+      "notes": "JCTC cover: the inset painting gets the estimator's depth detrended (the estimator read a bowl from the inset border) and rescaled to 0.05-0.45; the yellow frame, masthead and footer are pinned at 0.3 (= focus-depth) and covered by original-pixel overlays, so the painting moves as if seen through a window and the text never moves.",
+      "corrections": [
+        {
+          "type": "normalize",
+          "rect": [
+            0.108,
+            0.195,
+            0.94,
+            0.847
+          ],
+          "radius": 0.03,
+          "range": [
+            0.05,
+            0.45
+          ],
+          "detrend": 0.06,
+          "edge": 0.07
+        },
+        {
+          "type": "pin",
+          "value": 0.3,
+          "outside": {
+            "rect": [
+              0.108,
+              0.195,
+              0.94,
+              0.847
+            ],
+            "radius": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "src": "images/galleries/covers/cell_metabolism.jpg",
+      "out": "images/depth/covers/cell_metabolism.depth.png",
+      "status": "corrected",
+      "size": 1024,
+      "notes": "Cell Metabolism cover: automatic estimate (mouse and grass near, clouds far); the masthead and the issue line are pinned at 0.5 (= focus-depth) with a feathered edge and covered by original-pixel overlays. The estimator's near blob on the logo is removed by the pin.",
+      "corrections": [
+        {
+          "type": "pin",
+          "value": 0.5,
+          "feather": 0.07,
+          "rects": [
+            [
+              0.0,
+              0.0,
+              0.78,
+              0.24
+            ],
+            [
+              0.0,
+              0.9,
+              1.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "src": "images/galleries/covers/2026jacs.png",
+      "out": "images/depth/covers/2026jacs.depth.png",
+      "status": "approved",
+      "notes": "JACS 2026 artwork (no typography): automatic estimate reviewed; the ball-and-stick molecules come forward from the painted background."
     }
   ]
 }

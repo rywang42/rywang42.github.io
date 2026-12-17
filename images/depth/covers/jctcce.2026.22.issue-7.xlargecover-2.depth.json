@@ -1,0 +1,31 @@
+{
+  "source": "images/galleries/covers/jctcce.2026.22.issue-7.xlargecover-2.jpg",
+  "source_sha256": "b922cdc7e2f3a526c16bd5148ceadf8387ff0be6c1d7ea5e724cc9091f43c2c1",
+  "source_size": [
+    2453,
+    3262
+  ],
+  "map_size": [
+    770,
+    1024
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "8dece43d36e909d9",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "normalize",
+      "source_range": [
+        -0.022,
+        0.063
+      ]
+    },
+    {
+      "type": "pin",
+      "pinned_px": 361423
+    }
+  ],
+  "generated": "2026-12-17T19:50:09+00:00"
+}

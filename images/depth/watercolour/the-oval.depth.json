@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/the-oval.jpg",
+  "source_sha256": "60c81f95355cbf447b0ca864c182bf4840d7b0d29e2730407b0cd5a23f269e14",
+  "source_size": [
+    3696,
+    2463
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "af3f7d1fb257b043",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": -0.018428997113670766,
+      "b": -0.010229940919801228,
+      "c": 0.8483112088523005,
+      "samples": 46561,
+      "threshold": 0.453,
+      "sheet_px": 116696,
+      "replaced_px": 116613
+    }
+  ],
+  "generated": "2026-12-17T19:49:25+00:00"
+}

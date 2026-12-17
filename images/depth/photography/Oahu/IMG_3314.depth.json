@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Oahu/IMG_3314.JPG",
+  "source_sha256": "b504d2861204ce807ea250c0c3d39ab8d6575e08b64d9935b4f49d54381b3b9f",
+  "source_size": [
+    5249,
+    3499
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "3ea75e0b4380d72e",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:50:05+00:00"
+}

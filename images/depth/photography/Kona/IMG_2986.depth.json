@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Kona/IMG_2986.JPG",
+  "source_sha256": "851b01dc6ed40a574c5cc27d51b74ed59040a44e1b9b9d5de169e0ddf1065d33",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "904ac354f91b2e4f",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:57+00:00"
+}

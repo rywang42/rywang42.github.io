@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/walton-lighthouse.jpg",
+  "source_sha256": "b160749e55508597006d648e3ee0b2ad06185622286aacdd4f84b105ce0e63bc",
+  "source_size": [
+    3511,
+    2339
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "28d770bb3172a1ea",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": -0.08994620105971052,
+      "b": -0.03268908830502837,
+      "c": 0.8795229274609494,
+      "samples": 48527,
+      "threshold": 0.43,
+      "sheet_px": 121475,
+      "replaced_px": 121475
+    }
+  ],
+  "generated": "2026-12-17T19:49:27+00:00"
+}

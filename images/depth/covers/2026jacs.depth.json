@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/covers/2026jacs.png",
+  "source_sha256": "b4d064bbea5056e213569748d10caaa92879573e7840510cd286ac48b5801f31",
+  "source_size": [
+    2214,
+    2439
+  ],
+  "map_size": [
+    470,
+    518
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "8cccc5c15f3ff5c0",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:50:11+00:00"
+}

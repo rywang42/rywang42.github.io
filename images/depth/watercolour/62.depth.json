@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/watercolour/62.jpg",
+  "source_sha256": "117f9b9f79edda7730e35cb16a930fc7dbaefcbac41d853bfd65d98061b6678a",
+  "source_size": [
+    2211,
+    2948
+  ],
+  "map_size": [
+    388,
+    518
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "46c86a64a206249f",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:22+00:00"
+}

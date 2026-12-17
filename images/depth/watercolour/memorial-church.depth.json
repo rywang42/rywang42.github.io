@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/memorial-church.jpg",
+  "source_sha256": "35a827601cff72c4404c5bb669ad83a5efb5520bae35048a96b0c73a9cc6159b",
+  "source_size": [
+    5340,
+    3560
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "e4258769519173fd",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": 0.14025558206652577,
+      "b": 0.06758527953033933,
+      "c": 0.5398319077693798,
+      "samples": 46481,
+      "threshold": 0.445,
+      "sheet_px": 116265,
+      "replaced_px": 116265
+    }
+  ],
+  "generated": "2026-12-17T19:50:40+00:00"
+}

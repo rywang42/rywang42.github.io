@@ -1,0 +1,24 @@
+{
+  "source": "images/galleries/covers/cell_metabolism.jpg",
+  "source_sha256": "583856435f6c7789b7ec5c474f042dbbce5d2a6cb4471260e0a85dc1656f6f9f",
+  "source_size": [
+    591,
+    768
+  ],
+  "map_size": [
+    788,
+    1024
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "b088fb3a523bf137",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "pin",
+      "pinned_px": 231666
+    }
+  ],
+  "generated": "2026-12-17T19:50:10+00:00"
+}

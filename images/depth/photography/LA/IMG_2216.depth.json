@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/LA/IMG_2216.JPG",
+  "source_sha256": "17be1540338c2aa71d9e0ff4e0450e9cb1cf80ba48f64c3c8b0e664eb119b7a6",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "266f6c4ed1f3ac72",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:32+00:00"
+}

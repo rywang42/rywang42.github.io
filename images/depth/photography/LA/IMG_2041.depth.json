@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/LA/IMG_2041.JPG",
+  "source_sha256": "13f40a157140aa691ae8ee708df4d4524ae7b9d6fd8d73f00ffb64e96b246bd3",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "cba41440cabd762c",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:28+00:00"
+}

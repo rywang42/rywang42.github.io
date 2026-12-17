@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/watercolour/mom-birthday.png",
+  "source_sha256": "b5573141e11e7c8cfdce6cf5e3f6c63aaeaa7cd1f944e4b68bb0705d099d8e33",
+  "source_size": [
+    1333,
+    2000
+  ],
+  "map_size": [
+    345,
+    518
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "3fb70b31e3840180",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:22+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/20.JPG",
+  "source_sha256": "64c562ac7af50342206f982820c6e436d578f7760a56185ce94248dd29cbf972",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "c0083c88415539c2",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": -0.04519017773319745,
+      "b": 0.11671123033718223,
+      "c": 0.7715424913392184,
+      "samples": 21473,
+      "threshold": 0.441,
+      "sheet_px": 54749,
+      "replaced_px": 54749
+    }
+  ],
+  "generated": "2026-12-17T19:48:51+00:00"
+}

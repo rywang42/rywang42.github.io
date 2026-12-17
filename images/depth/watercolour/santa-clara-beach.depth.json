@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/santa-clara-beach.jpg",
+  "source_sha256": "8ec322e481d386fead4d604b8c4d3f22fc7dfea80a03f6e2c2cd15070e7221f5",
+  "source_size": [
+    3891,
+    2593
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "19c3e88bc3605384",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": 0.008254520484270986,
+      "b": -0.10336072758025805,
+      "c": 0.8840073014628069,
+      "samples": 47006,
+      "threshold": 0.445,
+      "sheet_px": 117709,
+      "replaced_px": 117414
+    }
+  ],
+  "generated": "2026-12-17T19:49:27+00:00"
+}

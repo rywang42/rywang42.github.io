@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/watercolour/stanford-bookmarks.jpg",
+  "source_sha256": "fb9a15356851469d5cebd9ccbe5bc7f313665a882b302072852ce320c1e44d4d",
+  "source_size": [
+    3696,
+    2463
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "951d29fa94919525",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:49:25+00:00"
+}

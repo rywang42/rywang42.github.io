@@ -1,0 +1,28 @@
+{
+  "source": "images/galleries/watercolour/3.JPG",
+  "source_sha256": "045b0f51033a46e7d8903573be548bb143babfc99c8d4e33e5476edbc9c761fd",
+  "source_size": [
+    4939,
+    3293
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "fa6593fa69c9a1bb",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "plane",
+      "a": 0.176512610704402,
+      "b": 0.4251549943097621,
+      "c": 0.48217379899388313,
+      "samples": 74340,
+      "replaced_px": 178710
+    }
+  ],
+  "generated": "2026-12-17T19:48:40+00:00"
+}

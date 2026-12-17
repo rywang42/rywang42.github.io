@@ -36,13 +36,30 @@ the model can never be downloaded in the browser.
 
 `tools/` is excluded from the Jekyll build.
 
-## Pilot images
+## Coverage
 
-| Gallery | Image | Map | Status |
-|---|---|---|---|
-| Watercolour | `images/galleries/watercolour/19.JPG` (Magdalene Bridge, 3rd row right) | 1024×683 | corrected: the sheet is replaced by a planar field; the thumb is kept |
-| Photography | `images/galleries/photography/Yosemite/IMG_3627.jpg` (granite wall, top left) | 345×518 | approved automatic estimate |
-| Journal covers | `images/galleries/covers/jpcafh.2026.130.issue-27.xlargecover-2.jpg` (J. Phys. Chem. A) | 770×1024 | corrected: manual artistic depth (rigid molecule plane + gently receding nebula) |
+Every image in the three galleries in the menu has a reviewed map: 72
+watercolours, 56 photographs, 4 journal covers. (`covers` and `illustration`
+are leftover theme demo galleries, not linked from the menu, and stay
+static.) Status per image is in `depth-jobs.json` (`notes` explains each
+decision) and in each `.depth.json` sidecar.
+
+| Kind | Images | Treatment |
+|---|---|---|
+| Photographs | all 56 | `approved`: automatic estimate, reviewed (ordering plausible, no visible errors) |
+| Watercolour held up / propped in front of a scene | 44 | `sheet`: paper found automatically and flattened, so the painted scene never bulges; the street, desk or wall behind keeps its real depth |
+| Watercolour photographed flat, filling the frame | 2, 3, 4, 5, 6, 1, 33 | whole-image `plane` (the estimator read depth into the painted scenes) |
+| Watercolour 19 (Magdalene Bridge) | 1 | hand-drawn `plane` polygon plus a `keep` for the thumb (the original pilot) |
+| Desk scenes, bookmarks, origami, collages | 20 | `approved` automatic estimate (physical objects, plausible) |
+| JPCA cover | 1 | `layers`: rigid molecule plane + receding nebula; text bands at focus + overlays |
+| JCTC cover | 1 | inset painting: detrended estimate (molecules forward); frame/text `pin`ned at focus + overlays, so the painting moves behind the frame like a window |
+| Cell Metabolism cover | 1 | automatic estimate (mouse near, clouds far); masthead and issue line `pin`ned at focus 0.5 + overlays |
+| JACS 2026 artwork | 1 | `approved` automatic (no typography; molecules come forward) |
+
+How the review was done: the generated `review/*.jpg` sheets (original | raw
+estimate | final) were inspected in contact sheets, every flattened sheet
+was checked for leaks into the desk or wall, and every image was opened in
+the lightbox (one renderer at a time, all `ready`).
 
 Why JPCA: the single ball-and-stick molecule separates cleanly from a dark,
 smooth nebula, and all typography sits in two straight bands (masthead
@@ -52,12 +69,9 @@ focus depth (no motion, `zoom: none`) and are also covered by original-pixel
 overlays. Between them the nebula recedes smoothly (`recede`: 0.3 at both
 band edges, 0.1 midway), so it drifts gently against the molecule without
 ever shearing against the text. A light depth of field (`focus-blur: 0.2`,
-WebGPU, desktop only) softens whichever plane the pointer is not over. The automatic estimate was rejected: it put the masthead
-"A" and the footer near and barely separated the molecule. The other covers
-stay static. JCTC (an inset painting with many overlapping elements) and
-Cell Metabolism (text drawn over clouds) would each need more careful masks.
-2026 JACS (watercolour textures and hand drawings with no clear layers) has no
-defensible depth.
+WebGPU, desktop only) softens whichever plane the pointer is not over. The
+automatic estimate was rejected: it put the masthead "A" and the footer near
+and barely separated the molecule.
 
 ## Setup (once)
 
@@ -83,10 +97,25 @@ once from a native arm64 shell to rebuild it.
    estimate | final map. Brighter means nearer. The map keeps the photo's
    orientation (EXIF applied) and aspect ratio.
 3. **Correct if needed:**
-   - *Paintings held in front of a scene:* add a `plane` correction with the
-     sheet polygon (normalised 0–1 image coordinates, tape included). Add
-     `keep` polygons for fingers in front of the paper. A painted sky must not
-     get depth of its own.
+   - *Paintings held in front of a scene:* add `{"type": "sheet"}`. It takes
+     the near region around the image centre (Otsu threshold on the
+     estimate), fits a robust plane, drops pixels that are off that plane
+     (a desk or wall touching the sheet, `tolerance`, default 0.06), refits
+     and flattens the sheet. Fingers more than `keep_margin` (0.06) nearer
+     than the paper keep their estimate. Options: `seed` [x, y] when the
+     sheet is off-centre, `polygon` to bound it, `tolerance: null` /
+     `keep_margin: null` to flatten everything inside. For full control use
+     `plane` with the sheet polygon (normalised 0–1 image coordinates, tape
+     included) and `keep` polygons for fingers. A painted sky must not get
+     depth of its own.
+   - *Paintings photographed flat, filling the frame:* `plane` with
+     `polygon` and `fit` both `[[0,0],[1,0],[1,1],[0,1]]`.
+   - *Covers with text over the artwork:* `pin` the text rectangles at one
+     value with a `feather` back into the estimate, set that value as the
+     image's `focus-depth` option, and add the same rectangles (or slightly
+     smaller) as `protect` overlays. For an inset painting, `normalize` the
+     inset (`rect`, `radius`, `range`, optional `detrend` and `edge`) and
+     `pin` with `outside` set to the inset.
    - *Illustrations / covers:* use `layers` (constant `background`, layers from
      polygons plus `min_luminance`, `min_component` to drop specks, and
      `protect` rectangles). Set the profile's `focus-depth` to the background
@@ -155,6 +184,8 @@ tilt reaches the full shift.
 - **Everything, instantly:** set `enabled: false` in `_data/immersive.yml`.
   Gallery pages then render exactly as before (no CSS, no JS, no switch).
 - **One image:** set its `immersive.enabled: false`, or delete the block.
+- **Back to the three pilots only:** delete the `immersive:` blocks from every
+  other image (or set them to `enabled: false`); the maps can stay.
 - **Only the cover's stronger effect:** set the `journal-covers` profile back to
   `strength: 0.006`, `focus-blur: 0`, remove `recede` from its job in
   `depth-jobs.json` and regenerate the map.

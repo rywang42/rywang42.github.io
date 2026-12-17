@@ -1,0 +1,30 @@
+{
+  "source": "images/galleries/watercolour/yosemite-valley.jpg",
+  "source_sha256": "2ce41e014f9ef6e6b6d8cbf2b7600ea1eeffc2d5fdda8633d07955ecb31dc942",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "1edc680416609235",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "sheet",
+      "a": -0.08990117675023114,
+      "b": 0.11233108382834955,
+      "c": 0.6770553283486979,
+      "samples": 46316,
+      "threshold": 0.426,
+      "sheet_px": 115900,
+      "replaced_px": 115451
+    }
+  ],
+  "generated": "2026-12-17T19:49:26+00:00"
+}

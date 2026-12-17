@@ -10,6 +10,13 @@ arts:
     Artistic rendition of photon absorption by a photoacid, followed by excited-state
     proton transfer, nonadiabatic transition through a conical intersection, and
     ground-state relaxation.
+  immersive:
+    enabled: true
+    depth: "images/depth/covers/jctcce.2026.22.issue-7.xlargecover-2.depth.png"
+    status: corrected
+    # Frame, masthead and footer sit at focus depth and are covered by original pixels;
+    # the inset painting moves behind them like a window.
+    protect: [[0.0, 0.0, 1.0, 0.195], [0.0, 0.847, 1.0, 1.0], [0.0, 0.195, 0.108, 0.847], [0.94, 0.195, 1.0, 0.847]]
 
 - image: "images/galleries/covers/cell_metabolism.jpg"
   order: "2"
@@ -25,6 +32,12 @@ arts:
     leucine directly binds Cav3.1 in hypothalamic POMC neurons, lowering its activation
     threshold and triggering satiety, revealing a molecular sensor linking dietary protein
     to appetite suppression.
+  immersive:
+    enabled: true
+    depth: "images/depth/covers/cell_metabolism.depth.png"
+    status: corrected
+    options: { focus-depth: 0.5 }  # = the depth the masthead and issue line are pinned at
+    protect: [[0.03, 0.05, 0.75, 0.23], [0.28, 0.915, 0.74, 0.96]]
 
 - image: "images/galleries/covers/jpcafh.2026.130.issue-27.xlargecover-2.jpg"
   order: "3"
@@ -46,5 +59,8 @@ arts:
   title: "Journal of American Chemical Society"
   description: >
     <a href="" target="_blank" rel="noopener noreferrer">Related paper (unpublished)</a><br>
-    
+  immersive:
+    enabled: true
+    depth: "images/depth/covers/2026jacs.depth.png"
+    status: approved
 ---

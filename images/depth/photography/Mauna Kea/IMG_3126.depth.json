@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Mauna Kea/IMG_3126.JPG",
+  "source_sha256": "2b6ac3b67acb8642c02de25c93eec24aac3bb94e980c25fce215fd91c188922e",
+  "source_size": [
+    5472,
+    3648
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "70e40d3daf2338bb",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:50:02+00:00"
+}

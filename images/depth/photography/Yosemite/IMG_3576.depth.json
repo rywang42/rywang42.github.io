@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Yosemite/IMG_3576.jpg",
+  "source_sha256": "d4a3e25cfc192171a4cc41f03a05434533fe9196a45a0d65c8e78760fcdb6d0b",
+  "source_size": [
+    2172,
+    1448
+  ],
+  "map_size": [
+    518,
+    345
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "4d5b78ef7e6f84cc",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T19:50:08+00:00"
+}

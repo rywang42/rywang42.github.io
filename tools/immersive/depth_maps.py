@@ -27,6 +27,11 @@ in depth-jobs.json:
           thresholds. Optional `recede` lets the background fall smoothly
           away between two rows (equal to `background` at both). `protect`
           rectangles are forced to the background value.
+  sheet   A sheet held up in front of the scene, found automatically (the near
+          region around the image centre) and replaced by a planar fit.
+  normalize  Rescale the estimate inside a region (an inset painting).
+  pin     Hold typography rectangles (or everything outside a region) at one
+          depth, feathered back into the estimate, so text never moves.
 
 Output: lossless 8-bit grayscale PNG, near = bright (the format
 <img-auto-parallax src-depth> reads), plus a .json sidecar recording the
@@ -209,7 +214,121 @@ def apply_layers(field: np.ndarray, rgb: np.ndarray, c: dict) -> tuple[np.ndarra
     return out, info
 
 
-CORRECTIONS = {"plane": apply_plane, "layers": apply_layers}
+def otsu(values: np.ndarray) -> float:
+    hist, edges = np.histogram(values, bins=256, range=(0.0, 1.0))
+    p = hist.astype(np.float64) / max(1, hist.sum())
+    w = np.cumsum(p)
+    mu = np.cumsum(p * (edges[:-1] + edges[1:]) / 2)
+    between = (mu[-1] * w - mu) ** 2 / np.maximum(w * (1 - w), 1e-12)
+    return float(edges[int(np.argmax(between)) + 1])
+
+
+def apply_sheet(field: np.ndarray, rgb: np.ndarray, c: dict) -> tuple[np.ndarray, dict]:
+    """A sheet of paper held up (or lying) in front of the scene, found
+    automatically: the connected near region (Otsu threshold on the estimate)
+    that contains `seed` (default: the image centre), holes filled. It is
+    replaced by a robust affine (planar) fit, so the painting on it never
+    bulges or dips with its painted content. A desk or wall that touches the
+    sheet is dropped by keeping only pixels within `tolerance` of the plane. Fingers in front of the sheet
+    keep their estimate where they are more than `keep_margin` nearer."""
+    h, w = field.shape
+    thr = float(c.get("threshold", otsu(field)))
+    m = field >= thr
+    if c.get("open"):
+        px = max(1, round(c["open"] * min(w, h)))
+        m = dilate(erode(m, px), px)
+    labels, n = ndimage.label(m)
+    sx, sy = c.get("seed", [0.5, 0.5])
+    lab = labels[min(h - 1, int(sy * h)), min(w - 1, int(sx * w))]
+    if lab == 0:  # seed fell in a gap: take the largest near component
+        sizes = ndimage.sum(m, labels, range(1, n + 1))
+        lab = int(np.argmax(sizes)) + 1
+    sheet = ndimage.binary_fill_holes(labels == lab)
+    if "polygon" in c:
+        sheet &= polygon_mask(c["polygon"], (w, h))
+    plane, info = fit_affine(field, erode(sheet, 2))
+    # Refine: a desk or wall touching the sheet joins the near region but does
+    # not lie on the sheet's plane. Keep the pixels within `tolerance` of the
+    # fit (painted dips inside the sheet come back as filled holes), then refit.
+    tol = c.get("tolerance", 0.06)
+    for _ in range(2 if tol else 0):
+        near_plane = sheet & (np.abs(field - plane) < tol)
+        labels, n = ndimage.label(near_plane)
+        if n == 0:
+            break
+        sizes = ndimage.sum(near_plane, labels, range(1, n + 1))
+        sheet = ndimage.binary_fill_holes(labels == int(np.argmax(sizes)) + 1)
+        plane, info = fit_affine(field, erode(sheet, 2))
+    out = field.copy()
+    margin = c.get("keep_margin", 0.06)
+    replace = sheet if margin is None else sheet & ~(field > plane + margin)
+    out[replace] = plane[replace]
+    info.update({"threshold": round(thr, 3), "sheet_px": int(sheet.sum()), "replaced_px": int(replace.sum())})
+    return np.clip(out, 0, 1), info
+
+
+def region_mask(c: dict, size: tuple[int, int]) -> np.ndarray:
+    """`rect` [x0, y0, x1, y1] with optional corner `radius` (fraction of width), or `polygon`."""
+    w, h = size
+    if "polygon" in c:
+        return polygon_mask(c["polygon"], size)
+    x0, y0, x1, y1 = c["rect"]
+    im = Image.new("L", size, 0)
+    ImageDraw.Draw(im).rounded_rectangle([x0 * w, y0 * h, x1 * w - 1, y1 * h - 1], radius=c.get("radius", 0) * w, fill=255)
+    return np.asarray(im) > 127
+
+
+def apply_normalize(field: np.ndarray, rgb: np.ndarray, c: dict) -> tuple[np.ndarray, dict]:
+    """Rescale the estimate inside a region (e.g. an inset painting on a cover)
+    from its own 2nd..98th percentile to `range`. Optional `detrend` (a blur
+    radius as a fraction of the shorter side) first removes large-scale shape;
+    `edge` (fraction of the shorter side) fades to the far end of `range`
+    towards the border."""
+    h, w = field.shape
+    m = region_mask(c, (w, h))
+    field = field.copy()
+    if c.get("detrend"):
+        # Remove the large-scale trend inside the region (e.g. a "bowl" the
+        # estimator reads from an inset's border), keeping local objects.
+        sigma = c["detrend"] * min(w, h)
+        wsum = ndimage.gaussian_filter(m.astype(np.float32), sigma)
+        trend = ndimage.gaussian_filter(np.where(m, field, 0).astype(np.float32), sigma) / np.maximum(wsum, 1e-6)
+        field[m] = field[m] - trend[m]
+    lo_p, hi_p = np.percentile(field[m], [2, 98])
+    lo, hi = c["range"]
+    out = field.copy()
+    out[m] = lo + (np.clip(field[m], lo_p, hi_p) - lo_p) / max(1e-6, hi_p - lo_p) * (hi - lo)
+    if c.get("edge"):  # fade to the far end of `range` towards the region's border
+        t = np.clip(ndimage.distance_transform_edt(m) / (c["edge"] * min(w, h)), 0, 1)
+        fade = t * t * (3 - 2 * t)
+        out[m] = lo + (out[m] - lo) * fade[m]
+    return out, {"source_range": [round(float(lo_p), 3), round(float(hi_p), 3)]}
+
+
+def apply_pin(field: np.ndarray, rgb: np.ndarray, c: dict) -> tuple[np.ndarray, dict]:
+    """Hold rectangles (typography) exactly at `value` (use the profile's
+    focus-depth, so they never move), blending back to the estimate over
+    `feather` (fraction of the shorter side). `outside` pins everything
+    outside a region instead (a cover's frame around an inset)."""
+    h, w = field.shape
+    pinned = np.zeros((h, w), bool)
+    for x0, y0, x1, y1 in c.get("rects", []):
+        pinned[round(y0 * h):round(y1 * h), round(x0 * w):round(x1 * w)] = True
+    if "outside" in c:
+        pinned |= ~region_mask(c["outside"], (w, h))
+    feather = c.get("feather", 0.0) * min(w, h)
+    if feather > 0:
+        dist = ndimage.distance_transform_edt(~pinned)
+        t = np.clip(1 - dist / feather, 0, 1)
+        weight = t * t * (3 - 2 * t)  # smoothstep: 1 on the pin, 0 at `feather` away
+    else:
+        weight = pinned.astype(np.float32)
+    out = weight * float(c["value"]) + (1 - weight) * field
+    return out.astype(np.float32), {"pinned_px": int(pinned.sum())}
+
+
+CORRECTIONS = {"plane": apply_plane, "layers": apply_layers, "sheet": apply_sheet,
+               "normalize": apply_normalize, "pin": apply_pin}
 
 
 def to_png(field: np.ndarray, levels: int) -> Image.Image:
