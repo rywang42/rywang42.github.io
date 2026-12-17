@@ -30,7 +30,7 @@ layout: default
             <div class="masonry-panel">
                 <div class="small-12 columns">
                     <div class="columns">
-                        <a href="#{{ art.order | plus: 1 }}"><img class="lightbox-image" src="{{ site.github.url }}/{{ art.image }}" alt="{{ art.title }}"></a>{% if art.description %}<p tabindex="0" class="lightbox-image-description">{{ art.description }}<a class="lightbox-close-description">×</a></p>{% endif %}
+                        <a href="#{{ art.order | plus: 1 }}"><img class="lightbox-image" src="{{ site.github.url }}/{{ art.image }}" alt="{{ art.title }}"{% if site.data.immersive.enabled and art.immersive.enabled and art.immersive.depth %} data-immersive-depth="{{ site.github.url }}/{{ art.immersive.depth }}" data-immersive-profile="{{ art.immersive.profile | default: page.title }}"{% if art.immersive.options %} data-immersive-options='{{ art.immersive.options | jsonify }}'{% endif %}{% if art.immersive.protect %} data-immersive-protect='{{ art.immersive.protect | jsonify }}'{% endif %}{% endif %}></a>{% if art.description %}<p tabindex="0" class="lightbox-image-description">{{ art.description }}<a class="lightbox-close-description">×</a></p>{% endif %}
                         <figcaption class="lightbox-caption">{% if art.title %}{{ art.title }}{% endif %} {% if art.artist %}- By {{ art.artist }}{% endif %}</figcaption>
                     </div>
                 </div>
@@ -39,3 +39,8 @@ layout: default
     </div>
 </aside>
 {% endfor %} {% endif %} {% endfor %}
+{% if site.data.immersive.enabled %}
+<link rel="stylesheet" href="{{ site.github.url }}/assets/css/immersive-viewer.css">
+<script type="application/json" id="immersive-config">{"profiles": {{ site.data.immersive.profiles | jsonify }}, "library": "{{ site.github.url }}/assets/js/vendor/img-auto-parallax/img-auto-parallax.js"}</script>
+<script type="module" src="{{ site.github.url }}/assets/js/immersive-viewer.js"></script>
+{% endif %}

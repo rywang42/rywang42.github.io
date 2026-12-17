@@ -1,0 +1,48 @@
+# Immersive (depth-aware) lightbox viewer.
+#
+# Master switch: set to false to turn the feature off everywhere. Gallery
+# pages then render exactly as before (no script, no stylesheet, no switch).
+# Visitors choose for themselves with the "Immersive view" switch under the
+# sidebar menu (remembered per browser; default on, off under reduced motion).
+enabled: true
+
+# Per-gallery presets. Keys are the gallery names (page titles). Values are
+# real <img-auto-parallax> attributes (img-auto-parallax 0.3.3), so they can be
+# tuned directly; per-image `immersive.options` in _galleries/*.yml override them.
+#
+#   strength      max displacement as a fraction of image HEIGHT (library default 0.03)
+#   focus-depth   nearness (0 far .. 1 near) of the plane that stays still
+#   focus-blur    depth-of-field amount 0..1 (WebGPU only; 0 = off)
+#   focus-blur-on "hover" = sharp at rest and after the pointer leaves
+#   smoothing     easing time constant in ms (higher = slower, gentler)
+#   zoom          "auto" = resting frame identical to the original;
+#                 "none" = no scaling at all (used where pixels must not move)
+#
+# Approximate apparent displacement (see tools/immersive/README.md):
+#   watercolour   ~0.3% of width per layer, ~0.5% paper-vs-background
+#   photography   ~0.9% of width per layer, ~1.8% nearest-vs-farthest
+#   journal-covers ~1.7% of width for the molecule, ~0.7% the other way for the
+#                  nebula centre; masthead/footer rows sit at focus depth and are
+#                  covered by original-pixel overlays, so they never move
+profiles:
+  watercolour:
+    strength: 0.01
+    focus-depth: 0.5
+    focus-blur: 0.5
+    focus-blur-on: hover
+    smoothing: 350
+    zoom: auto
+  photography:
+    strength: 0.012
+    focus-depth: 0.5
+    focus-blur: 0.35
+    focus-blur-on: hover
+    smoothing: 200
+    zoom: auto
+  journal-covers:
+    strength: 0.025
+    focus-depth: 0.3
+    focus-blur: 0.2
+    focus-blur-on: hover
+    smoothing: 400
+    zoom: none

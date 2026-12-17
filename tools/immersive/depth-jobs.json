@@ -1,0 +1,55 @@
+{
+  "model": {
+    "path": "node_modules/img-auto-parallax/models/depth-anything-v2-small-q4f16.onnx",
+    "sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e"
+  },
+  "jobs": [
+    {
+      "src": "images/galleries/watercolour/19.JPG",
+      "out": "images/depth/watercolour/19.depth.png",
+      "size": 1024,
+      "status": "corrected",
+      "notes": "Magdalene Bridge, painting held in front of the real canal. The estimator gave the sheet a dip where the painted river is; replaced by an affine (planar inverse-depth) field fitted on the paper margin. Thumb at bottom-left keeps its estimate where nearer than the sheet.",
+      "corrections": [
+        {
+          "type": "plane",
+          "polygon": [[0.022, 0.440], [0.553, 0.326], [0.624, 0.822], [0.300, 0.932], [0.200, 0.965], [0.155, 0.975], [0.083, 0.998], [0.072, 0.885], [0.053, 0.720]],
+          "band": 0.03,
+          "keep": [[[0.0, 0.80], [0.062, 0.80], [0.075, 0.90], [0.110, 0.905], [0.150, 0.910], [0.168, 0.930], [0.172, 0.975], [0.200, 1.0], [0.0, 1.0]]]
+        }
+      ]
+    },
+    {
+      "src": "images/galleries/photography/Yosemite/IMG_3627.jpg",
+      "out": "images/depth/photography/Yosemite/IMG_3627.depth.png",
+      "status": "approved",
+      "notes": "Granite wall, forest and meadow. Automatic estimate reviewed: monotonic sky < wall < trees < meadow, no visible errors. Used unchanged."
+    },
+    {
+      "src": "images/galleries/covers/jpcafh.2026.130.issue-27.xlargecover-2.jpg",
+      "out": "images/depth/covers/jpcafh.2026.130.issue-27.xlargecover-2.depth.png",
+      "size": 1024,
+      "status": "corrected",
+      "notes": "J. Phys. Chem. A cover. Automatic estimate rejected (it put the masthead 'A' and footer near and barely separated the molecule). Manual artistic depth: a flat background plane plus the ball-and-stick molecule as ONE rigid plane, so its geometry is never warped. Masthead and footer forced to the background (= focus) value and additionally covered by original-pixel overlays in the viewer.",
+      "corrections": [
+        {
+          "type": "layers",
+          "background": 0.3,
+          "recede": { "y": [0.27, 0.915], "value": 0.1 },
+          "layers": [
+            {
+              "polygon": [[0.12, 0.315], [0.93, 0.315], [0.93, 0.705], [0.12, 0.705]],
+              "min_luminance": 0.26,
+              "open": 0.0015,
+              "close": 0.01,
+              "min_component": 0.002,
+              "grow": 0.006,
+              "value": 0.8
+            }
+          ],
+          "protect": [[0.0, 0.0, 1.0, 0.27], [0.0, 0.915, 1.0, 1.0]]
+        }
+      ]
+    }
+  ]
+}

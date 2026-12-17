@@ -280,4 +280,8 @@ arts:
   order: "56"
   title: "Yosemite"
   description: "[Yosemite]"
+  immersive:
+    enabled: true
+    depth: "images/depth/photography/Yosemite/IMG_3627.depth.png"
+    status: approved  # automatic estimate, reviewed
 

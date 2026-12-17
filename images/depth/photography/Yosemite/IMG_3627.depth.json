@@ -1,0 +1,19 @@
+{
+  "source": "images/galleries/photography/Yosemite/IMG_3627.jpg",
+  "source_sha256": "f5b32eb09c60efc2d7c6caf1060aef920f199a506dd766b811783c48b5cab162",
+  "source_size": [
+    1448,
+    2172
+  ],
+  "map_size": [
+    345,
+    518
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "4a0715beac47a7b2",
+  "status": "approved",
+  "corrections": [],
+  "generated": "2026-12-17T18:57:14+00:00"
+}

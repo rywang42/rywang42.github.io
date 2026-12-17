@@ -1,0 +1,124 @@
+/* Immersive lightbox viewer. Only affects lightboxes whose image has an
+   approved depth map; everything else on the page is unchanged. */
+
+/* `position: relative` with no offsets does not move anything; it only makes
+   this column the reference box for the overlay below. */
+.iap-host {
+  position: relative;
+}
+
+/* Sits exactly on top of the original <img class="lightbox-image">. */
+.iap-stage {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  opacity: 0;
+  line-height: 0;
+  transition: opacity 0.25s ease;
+}
+
+.iap-stage.is-ready {
+  opacity: 1;
+}
+
+.iap-stage img-auto-parallax {
+  display: block;
+  width: 100%;
+  height: 100%;
+  --img-auto-parallax-fade: 0.35s;
+}
+
+/* Original pixels of protected regions (journal mastheads, credits), drawn
+   above the renderer so typography never shifts or blurs. */
+.iap-protect {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  background-repeat: no-repeat;
+}
+
+/* On phones the image follows the tilt, so pointer events are not needed:
+   taps (next image) and long-presses (save image) reach the original <img>. */
+.iap-stage.is-tilt {
+  pointer-events: none;
+}
+
+/* Site-wide switch, appended under the sidebar menu (and under the banner on
+   phones, where the menu is hidden). Quiet, in the menu's typeface. */
+.iap-switch {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.55em;
+  width: 100%;
+  margin: 1.25rem 0 0;
+  padding: 0.4rem 1rem;
+  border: 0;
+  background: transparent;
+  color: #fefefe;
+  font-family: "Source Sans Pro", Helvetica, Arial, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.iap-switch:hover,
+.iap-switch:focus-visible {
+  opacity: 1;
+}
+
+.iap-switch:focus-visible {
+  outline: 2px solid #fefefe;
+  outline-offset: 2px;
+}
+
+.iap-switch-track {
+  position: relative;
+  flex: none;
+  width: 26px;
+  height: 14px;
+  border: 1.5px solid #fefefe;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.iap-switch-knob {
+  position: absolute;
+  top: 1.5px;
+  left: 1.5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fefefe;
+  transition: transform 0.2s ease;
+}
+
+.iap-switch[aria-checked="true"] .iap-switch-track {
+  background: #74a69a;
+}
+
+.iap-switch[aria-checked="true"] .iap-switch-knob {
+  transform: translateX(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iap-stage,
+  .iap-stage img-auto-parallax {
+    transition: none;
+    --img-auto-parallax-fade: 0s;
+  }
+  .iap-switch,
+  .iap-switch-track,
+  .iap-switch-knob {
+    transition: none;
+  }
+}
+
+/* The open lightbox receives focus for keyboard use; no ring on the frame itself. */
+.lightbox-popup:focus {
+  outline: none;
+}

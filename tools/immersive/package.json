@@ -1,0 +1,14 @@
+{
+  "name": "rywang42-immersive-viewer-tools",
+  "private": true,
+  "description": "Pinned build step that bundles img-auto-parallax for the static Jekyll site, plus the model used by depth_maps.py.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "img-auto-parallax": "0.3.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.19.12"
+  }
+}

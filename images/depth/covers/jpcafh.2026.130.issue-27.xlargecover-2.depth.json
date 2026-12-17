@@ -1,0 +1,29 @@
+{
+  "source": "images/galleries/covers/jpcafh.2026.130.issue-27.xlargecover-2.jpg",
+  "source_sha256": "dac37387c7630d6319a56c62824303628d56d04f5cb7a76bac4f835010eb6b41",
+  "source_size": [
+    2453,
+    3262
+  ],
+  "map_size": [
+    770,
+    1024
+  ],
+  "model": "Depth Anything V2 Small (q4f16 ONNX, Apache-2.0)",
+  "model_sha256": "eca72971aea64216d767c70c534160de53b5435b588d362bac6dbd5a73f9bf1e",
+  "encoding": "8-bit grayscale PNG, near = bright",
+  "job": "10072f023d1faf43",
+  "status": "corrected",
+  "corrections": [
+    {
+      "type": "layers",
+      "layers": [
+        {
+          "value": 0.8,
+          "px": 86694
+        }
+      ]
+    }
+  ],
+  "generated": "2026-12-17T19:10:43+00:00"
+}

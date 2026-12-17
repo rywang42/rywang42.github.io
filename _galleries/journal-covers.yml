@@ -33,7 +33,14 @@ arts:
     <a href="https://doi.org/10.1021/acs.jpca.6c02145" target="_blank" rel="noopener noreferrer">Related paper</a><br>
     July 9, 2026, Volume 130, Issue 27, pp. 5115-5308.
     Schematic depiction of a photoexcited dihydroazulene molecule after photoexcitation.
-    
+  immersive:
+    enabled: true
+    depth: "images/depth/covers/jpcafh.2026.130.issue-27.xlargecover-2.depth.png"
+    status: corrected  # manual artistic depth: rigid molecule plane, gently receding nebula
+    # Masthead and footer are covered by original-pixel overlays (x0, y0, x1, y1 as
+    # fractions of the image) so typography can never shift or blur.
+    protect: [[0.0, 0.0, 1.0, 0.27], [0.0, 0.915, 1.0, 1.0]]
+
 - image: "images/galleries/covers/2026jacs.png"
   order: "4"
   title: "Journal of American Chemical Society"

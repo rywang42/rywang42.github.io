@@ -105,6 +105,10 @@ arts:
   order: "21"
   title: "Magdalene Bridge"
   description: "There will possibly be punters advertising their punting trips to you."
+  immersive:
+    enabled: true
+    depth: "images/depth/watercolour/19.depth.png"
+    status: corrected  # sheet replaced by a planar depth field (tools/immersive/depth-jobs.json)
 
 - image: "images/galleries/watercolour/20.JPG"
   order: "22"

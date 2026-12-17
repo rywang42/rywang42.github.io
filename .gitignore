@@ -10,3 +10,6 @@ bin
 vendor/ruby
 Gemfile.lock
 .DS_Store
+# immersive viewer tooling (local only)
+tools/immersive/node_modules
+tools/immersive/review
